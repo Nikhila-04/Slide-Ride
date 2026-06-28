@@ -1,0 +1,220 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+    overflow:hidden;
+}
+
+.container{
+    height:100vh;
+    padding:20px;
+}
+
+header{
+    height:70px;
+    display:flex;
+    align-items:center;
+    padding-left:20px;
+}
+
+header h1{
+    color:#FFD700;
+    font-size:55px;
+    font-weight:700;
+}
+
+.main-container{
+    height:calc(100vh - 90px);
+    display:flex;
+    gap:25px;
+}
+
+/* LEFT SIDE */
+
+.car-list{
+    width:320px;
+    overflow-y:auto;
+    padding-right:10px;
+}
+
+.car-list::-webkit-scrollbar{
+    width:8px;
+}
+
+.car-list::-webkit-scrollbar-thumb{
+    background:#FFD700;
+    border-radius:20px;
+}
+
+.car-card{
+    background:#161616;
+    border:1px solid #2b2b2b;
+    border-radius:25px;
+    margin-bottom:20px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.car-card:hover{
+    transform:translateX(8px);
+    border-color:#FFD700;
+}
+
+.car-card.active{
+    border:2px solid #FFD700;
+}
+
+.car-card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+
+.car-card h3{
+    padding:18px;
+    text-align:center;
+    color:#FFD700;
+    font-size:30px;
+}
+
+/* RIGHT SIDE */
+
+.showcase{
+    flex:1;
+    background:#141414;
+    border-radius:35px;
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+}
+
+.showcase-header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#carName{
+    color:#FFD700;
+    font-size:50px;
+}
+
+/* Horizontal Slider */
+
+.image-slider{
+    display:flex;
+    gap:30px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    height:100%;
+    padding-bottom:10px;
+}
+
+.image-slider::-webkit-scrollbar{
+    height:10px;
+}
+
+.image-slider::-webkit-scrollbar-thumb{
+    background:#FFD700;
+    border-radius:20px;
+}
+
+.slide-image{
+    min-width:900px;
+    height:550px;
+    object-fit:cover;
+    border-radius:30px;
+    flex-shrink:0;
+    box-shadow:0 15px 35px rgba(0,0,0,.6);
+    transition:0.3s;
+}
+
+.slide-image:hover{
+    transform:scale(1.02);
+}
+
+@media(max-width:1200px){
+
+    .slide-image{
+        min-width:700px;
+        height:450px;
+    }
+}
+
+@media(max-width:900px){
+
+    body{
+        overflow:auto;
+    }
+
+    .main-container{
+        flex-direction:column;
+    }
+
+    .car-list{
+        width:100%;
+        display:flex;
+        overflow-x:auto;
+        gap:20px;
+    }
+
+    .car-card{
+        min-width:250px;
+    }
+
+    .slide-image{
+        min-width:95%;
+        height:300px;
+    }
+
+    #carName{
+        font-size:35px;
+    }
+}
+header{
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+}
+
+.wishlist-section{
+    background:#1b1b1b;
+    color:#FFD700;
+    padding:12px 20px;
+    border-radius:30px;
+    font-size:18px;
+    border:1px solid #FFD700;
+}
+
+#wishlistCount{
+    margin-left:10px;
+    font-weight:bold;
+}
+
+.wishlist-btn{
+    width:90%;
+    margin:15px auto 20px;
+    display:block;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#FFD700;
+    color:black;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.wishlist-btn:hover{
+    transform:scale(1.05);
+}
