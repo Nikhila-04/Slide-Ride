@@ -31,8 +31,6 @@ Dual-Car-Slider
 │── index.html
 │── style.css
 │── script.js
-│── images/
-└── README.md
 ```
 
 ---
